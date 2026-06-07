@@ -1,0 +1,101 @@
+# =========================
+# .NET / Visual Studio
+# =========================
+.vs/
+bin/
+obj/
+Debug/
+Release/
+publish/
+x64/
+x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output files (should only be in bin/)
+*.dll
+*.exe
+*.pdb
+*.exe.config
+
+# =========================
+# ASP.NET Core
+# =========================
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+secrets.json
+
+# =========================
+# EF Core
+# =========================
+Migrations/*.cs.bak
+__EFMigrationsHistory
+
+# =========================
+# Logs & Temp
+# =========================
+logs/
+*.log
+*.tmp
+*.temp
+TempBuilds/
+Resources/
+
+# =========================
+# Database Local Files
+# =========================
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# =========================
+# Node / Tooling (if any)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# =========================
+# Windsurf / AI Tools
+# =========================
+.windsurf/
+.windsurf-cache/
+.ai/
+.ai-cache/
+.cursor/
+.history/
+.cache/
+.tmp/
+
+# =========================
+# OS Files
+# =========================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# =========================
+# Markdown (as per your request)
+# =========================
+*.md
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.rar
+*.7z
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+/SYNCLO.Api/wwwroot/MLModels/haarcascade_eye.xml
+/SYNCLO.Api/wwwroot/MLModels/haarcascade_frontalface_default.xml
+/SYNCLO.Api/wwwroot/MLModels/w600k_r50.onnx
+/SYNCLO.Api/Properties/PublishProfiles/FolderProfile.pubxml

@@ -1,0 +1,6 @@
+@IMERP.Api_HostAddress = http://localhost:5037
+
+GET {{IMERP.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
